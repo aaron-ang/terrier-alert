@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     "certifi==2026.11.20",
     "curl_cffi==0.17.0",
-    "fastapi[standard]==0.165.0",
+    "fastapi[standard]==0.168.0",
     "pendulum==3.3.0",
     "pydantic==2.14.4",
     "pymongo==4.20.2",
